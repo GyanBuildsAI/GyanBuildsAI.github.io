@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyan Builds AI · Real AI apps, built from idea to production</title>
+<meta name="description" content="Gyan Builds AI: complete AI projects built step by step, from an empty folder to production. RAG, AI agents, MCP, Java and Python backends, AWS and DevOps. Free source code for every video.">
+<meta property="og:title" content="Gyan Builds AI">
+<meta property="og:description" content="Real AI apps, built from idea to production. Free source code for every video.">
+<meta property="og:image" content="https://gyanbuildsai.github.io/assets/og.jpg">
+<meta property="og:url" content="https://gyanbuildsai.github.io/">
+<link rel="canonical" href="https://gyanbuildsai.github.io/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070D1F">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#070D1F; --bg2:#0B1530; --card:#0E1A3A; --line:rgba(59,130,246,.22);
+  --blue:#3B82F6; --cyan:#22D3EE; --white:#F8FAFC; --muted:#94A3B8; --soft:#CBD5E1;
+  --green:#34D399; --amber:#FBBF24; --red:#F87171;
+  --font:'Avenir Next',Inter,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+  --mono:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+.hero .wrap>*,.feat>*,.about>*,.grid2>*,.grid3>*,.stats>*,.steps>*,.certs>*{min-width:0}
+img{max-width:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:var(--font);line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-image:linear-gradient(rgba(59,130,246,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(59,130,246,.05) 1px,transparent 1px);
+  background-size:56px 56px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.grad{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.kick{font-size:13px;letter-spacing:.28em;font-weight:800;color:var(--cyan);text-transform:uppercase}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin:10px 0 14px}
+.lead{color:var(--soft);font-size:18px;max-width:720px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:linear-gradient(90deg,var(--blue),var(--cyan));color:#04122e;box-shadow:0 10px 30px rgba(34,211,238,.25)}
+.btn-g{border:1.5px solid var(--line);background:rgba(14,26,58,.6)}
+.btn-g:hover{border-color:var(--cyan)}
+.card{background:linear-gradient(180deg,rgba(14,26,58,.92),rgba(11,21,48,.92));border:1px solid var(--line);border-radius:20px}
+.chip{display:inline-block;padding:6px 12px;border-radius:999px;font-size:13.5px;font-weight:600;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3);color:var(--soft);margin:0 6px 8px 0}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,13,31,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(59,130,246,.15)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:19px}
+.brand img{width:36px;height:36px}
+.links{display:flex;gap:28px;align-items:center;font-weight:600;color:var(--soft);font-size:15px}
+.links a:hover{color:var(--cyan)}
+.links .btn{padding:9px 16px;font-size:14px}
+.menu{display:none;background:none;border:0;color:var(--white);font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{padding:84px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);letter-spacing:-.02em;margin:16px 0 20px}
+.hero .lead{font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.who{display:flex;align-items:center;gap:14px;margin-top:34px;color:var(--muted);font-size:15px}
+.who img{width:52px;height:52px;border-radius:50%}
+.who b{color:var(--white)}
+
+/* chat mock */
+.chat{padding:0;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.chat .top{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.dot{width:11px;height:11px;border-radius:50%;background:#334155}
+.chat .top span{margin-left:8px}
+.chat .body{padding:22px;display:flex;flex-direction:column;gap:14px;font-size:15px}
+.q{align-self:flex-end;background:var(--blue);color:#fff;padding:10px 16px;border-radius:16px 16px 4px 16px;max-width:80%}
+.a{align-self:flex-start;background:#13224a;border:1px solid var(--line);padding:12px 16px;border-radius:16px 16px 16px 4px;max-width:90%;color:var(--soft)}
+.a b{color:var(--white)}
+.cite{color:var(--cyan);font-weight:700}
+.src{display:block;margin-top:8px;font-family:var(--mono);font-size:12.5px;color:var(--green)}
+.no{border-color:rgba(248,113,113,.45)}
+.no .src{color:var(--red)}
+.chat .foot{padding:12px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:10px}
+.stat{padding:22px 24px}
+.stat b{display:block;font-size:30px;font-weight:800}
+.stat span{color:var(--muted);font-size:14.5px}
+
+/* featured */
+.feat{display:grid;grid-template-columns:1.05fr .95fr;gap:0;overflow:hidden}
+.feat{align-items:center}.feat .im{padding:26px 0 26px 26px}.feat img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:14px;border:1px solid var(--line)}
+.feat .txt{padding:36px 38px}
+.feat h3{font-size:28px;margin:10px 0 12px}
+.feat ul{padding:0;margin:16px 0 22px;list-style:none;color:var(--soft)}
+.feat li{padding-left:28px;position:relative;margin:7px 0}
+.feat li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;padding:5px 10px;border-radius:8px;background:rgba(52,211,153,.12);color:var(--green);border:1px solid rgba(52,211,153,.35)}
+
+/* grids */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+.tile{padding:26px}
+.tile .ic{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;
+  background:linear-gradient(135deg,rgba(59,130,246,.25),rgba(34,211,238,.18));border:1px solid var(--line);margin-bottom:16px}
+.tile h3{font-size:20px;margin-bottom:8px}
+.tile p{margin:0;color:var(--muted);font-size:15.5px}
+.skill h3{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:34px;counter-reset:s}
+.step{padding:22px;position:relative}
+.step:before{counter-increment:s;content:counter(s);display:flex;width:38px;height:38px;border-radius:11px;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));color:#04122e;font-weight:800;margin-bottom:12px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.cert{display:flex;gap:18px;align-items:center;padding:24px}
+.cert .aws{flex:none;width:64px;height:64px;border-radius:16px;background:#FF9900;color:#111;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px}
+.cert b{display:block;font-size:18px}
+.cert span{color:var(--muted);font-size:14.5px}
+
+/* roadmap */
+.road{display:flex;flex-direction:column;gap:12px;margin-top:30px}
+.road .r{display:flex;align-items:center;gap:16px;padding:18px 22px}
+.road .st{flex:none;font-size:12px;font-weight:800;letter-spacing:.1em;padding:5px 10px;border-radius:8px}
+.live{background:rgba(52,211,153,.12);color:var(--green);border:1px solid rgba(52,211,153,.35)}
+.next{background:rgba(251,191,36,.12);color:var(--amber);border:1px solid rgba(251,191,36,.35)}
+.plan{background:rgba(148,163,184,.12);color:var(--muted);border:1px solid rgba(148,163,184,.3)}
+.road b{font-size:17px}
+.road span.d{color:var(--muted);font-size:14.5px;display:block}
+
+/* about */
+.about{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center;padding:40px}
+.about img{width:240px;height:240px;border-radius:50%}
+.about p{color:var(--soft);font-size:17px;margin:12px 0 0}
+.note{color:var(--muted);font-size:14px;margin-top:16px}
+
+/* final cta */
+.final{text-align:center;padding:60px 30px;background:radial-gradient(ellipse at top,rgba(34,211,238,.16),transparent 60%),linear-gradient(180deg,#0E1A3A,#0B1530)}
+.final .cta{justify-content:center}
+
+footer{border-top:1px solid rgba(59,130,246,.15);padding:34px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .brand{font-size:16px}
+footer .brand img{width:28px;height:28px}
+footer .fl{display:flex;gap:22px}
+footer a:hover{color:var(--cyan)}
+
+@media (max-width:960px){
+  .hero .wrap,.feat,.about{grid-template-columns:1fr}
+  .feat .im{padding:22px 22px 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid3{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .about{text-align:center;justify-items:center}
+}
+@media (max-width:720px){
+  .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:18px;padding:22px;background:var(--bg2);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .menu{display:block}
+  .grid3,.grid2,.certs,.steps{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .feat .txt{padding:26px}
+  .feat .im{padding:20px 20px 0}
+  .cta .btn{flex:1 1 auto;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="">Gyan Builds AI</a>
+    <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#use-cases">Use cases</a>
+      <a href="#skills">Tech stack</a>
+      <a href="#about">About</a>
+      <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ YouTube</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kick">AI engineering · step by step</div>
+      <h1>Real AI apps, built from <span class="grad">idea to production</span>.</h1>
+      <p class="lead">Complete AI projects, coded line by line, tested and shipped in Docker. Every video shows how the app would be used in a real company, and every line of code is free on GitHub.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+        <a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">⭐ Free code on GitHub</a>
+      </div>
+      <div class="who"><img src="assets/profile.png" alt="Gyan"><div><b>Gyan</b> · Software engineer, AWS Certified<br>RAG · AI agents · Java &amp; Python · AWS</div></div>
+    </div>
+
+    <div class="card chat" aria-label="Example from the RAG policy assistant project">
+      <div class="top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>Policy Assistant · from Project 01</span></div>
+      <div class="body">
+        <div class="q">How many sick days do I get?</div>
+        <div class="a">Employees receive <b>12 days</b> of paid sick leave per year <span class="cite">[1]</span>.
+          <span class="src">[1] leave_policy.md · 3. Sick leave</span></div>
+        <div class="q">What is the CEO's salary?</div>
+        <div class="a no">I couldn't find this in the company policies. Please contact HR.
+          <span class="src">✗ Not in the documents: refuses to guess</span></div>
+      </div>
+      <div class="foot"><span>Hybrid search · reranking · citations</span><span>Demo · fictional company</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="card stat"><b class="grad">7+ yrs</b><span>building enterprise software</span></div>
+    <div class="card stat"><b class="grad">2× AWS</b><span>Certified, Associate level</span></div>
+    <div class="card stat"><b class="grad">100%</b><span>free source code, MIT licensed</span></div>
+    <div class="card stat"><b class="grad">0 → Prod</b><span>empty folder to running container</span></div>
+  </div>
+</div>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="kick">Projects</div>
+    <h2>Builds you can run yourself</h2>
+    <p class="lead">Each project is a full app, not a notebook demo: an API, a UI, tests, Docker, and a checklist of what to fix before real users touch it.</p>
+
+    <div class="card feat" style="margin-top:34px">
+      <div class="im"><img src="assets/rag-thumb.jpg" alt="Project 01: an AI chatbot that refuses to guess"></div>
+      <div class="txt">
+        <span class="badge">PROJECT 01</span>
+        <h3>A production RAG chatbot that refuses to guess</h3>
+        <p style="color:var(--soft);margin:0">An assistant that answers employee questions only from company policies, cites the exact section, and says "I don't know" instead of inventing an answer.</p>
+        <ul>
+          <li>Hybrid search: vectors + BM25 keywords, merged with RRF</li>
+          <li>Cross-encoder reranking and grounded prompts with citations</li>
+          <li>Streaming FastAPI backend and a one-line website widget</li>
+          <li>Unit tests without an API key, and Docker</li>
+        </ul>
+        <div><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">Chroma</span><span class="chip">FastAPI</span><span class="chip">Groq</span><span class="chip">Docker</span></div>
+        <div class="cta" style="margin-top:18px">
+          <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ Watch the build</a>
+          <a class="btn btn-g" href="https://github.com/GyanBuildsAI/rag-policy-assistant" target="_blank" rel="noopener">View code</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="use-cases" style="background:linear-gradient(180deg,transparent,rgba(11,21,48,.7),transparent)">
+  <div class="wrap">
+    <div class="kick">Where it's used</div>
+    <h2>How companies use apps like these</h2>
+    <p class="lead">The same patterns power real business tools. Swap the documents or the data, and the app solves a different problem.</p>
+    <div class="grid3">
+      <div class="card tile"><div class="ic">🧑‍💼</div><h3>HR policy assistant</h3><p>Leave, travel and conduct questions answered in seconds, with the exact policy section.</p></div>
+      <div class="card tile"><div class="ic">🛠️</div><h3>IT helpdesk</h3><p>Security rules, device policies and how-to guides, straight from the runbooks.</p></div>
+      <div class="card tile"><div class="ic">💬</div><h3>Customer support</h3><p>Answers from product manuals and FAQs, with a source the agent can check.</p></div>
+      <div class="card tile"><div class="ic">🏦</div><h3>Banking &amp; insurance</h3><p>Product terms and eligibility rules, where a wrong answer is not an option.</p></div>
+      <div class="card tile"><div class="ic">🏥</div><h3>Hospital admin</h3><p>Admission, billing and process questions for staff, from internal procedures.</p></div>
+      <div class="card tile"><div class="ic">⚖️</div><h3>Legal &amp; contracts</h3><p>Search clauses across long contracts and see exactly where each answer comes from.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kick">The method</div>
+    <h2>How every build works</h2>
+    <p class="lead">The same way software is built at work: plan it, build it in small steps, prove it works, and ship it.</p>
+    <div class="steps">
+      <div class="card step"><h3>Problem</h3><p>A real business problem, and a demo of the finished app.</p></div>
+      <div class="card step"><h3>Architecture</h3><p>Flow diagrams first, and why each component was chosen.</p></div>
+      <div class="card step"><h3>Code</h3><p>From an empty folder, line by line, with every new term explained.</p></div>
+      <div class="card step"><h3>Test</h3><p>Unit tests and real questions, including the ones it should refuse.</p></div>
+      <div class="card step"><h3>Ship</h3><p>Docker, deployment, and a production checklist.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:linear-gradient(180deg,transparent,rgba(11,21,48,.7),transparent)">
+  <div class="wrap">
+    <div class="kick">Tech stack</div>
+    <h2>What the projects are built with</h2>
+    <p class="lead">AI on top of solid engineering: backend, frontend, data, cloud and DevOps.</p>
+    <div class="grid2">
+      <div class="card tile skill"><h3>🤖 AI &amp; LLM apps</h3>
+        <span class="chip">Generative AI</span><span class="chip">Agentic AI</span><span class="chip">RAG</span><span class="chip">LLM integration</span><span class="chip">LangChain</span><span class="chip">Vector databases</span><span class="chip">Hybrid search</span><span class="chip">Reranking</span><span class="chip">Prompt engineering</span></div>
+      <div class="card tile skill"><h3>⚙️ Backend</h3>
+        <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Spring Security</span><span class="chip">Spring Data JPA</span><span class="chip">Hibernate</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">C# · ASP.NET Core</span><span class="chip">EF Core</span><span class="chip">REST APIs</span><span class="chip">Microservices</span></div>
+      <div class="card tile skill"><h3>🖥️ Frontend &amp; mobile</h3>
+        <span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Blazor · Fluent UI</span><span class="chip">HTML · CSS</span><span class="chip">Bootstrap</span><span class="chip">Android</span></div>
+      <div class="card tile skill"><h3>☁️ AWS cloud</h3>
+        <span class="chip">EC2</span><span class="chip">S3</span><span class="chip">RDS</span><span class="chip">EBS</span><span class="chip">Elastic Load Balancing</span><span class="chip">CloudFront</span><span class="chip">Route 53</span><span class="chip">ACM</span><span class="chip">SES</span><span class="chip">Lambda</span><span class="chip">API Gateway</span><span class="chip">CodeBuild</span></div>
+      <div class="card tile skill"><h3>🐳 DevOps &amp; containers</h3>
+        <span class="chip">Docker</span><span class="chip">Docker Compose</span><span class="chip">Kubernetes</span><span class="chip">CI/CD</span><span class="chip">GitHub Actions</span><span class="chip">Git</span><span class="chip">Maven</span><span class="chip">Gradle</span></div>
+      <div class="card tile skill"><h3>🗄️ Data &amp; testing</h3>
+        <span class="chip">Oracle · PL/SQL</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">SQL Server</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">Elasticsearch</span><span class="chip">JUnit</span><span class="chip">Mockito</span><span class="chip">pytest</span><span class="chip">Postman · Swagger</span></div>
+    </div>
+
+    <div class="certs">
+      <div class="card cert"><div class="aws">AWS</div><div><b>AWS Certified Solutions Architect – Associate</b><span>Designing secure, resilient and cost-effective systems on AWS</span></div></div>
+      <div class="card cert"><div class="aws">AWS</div><div><b>AWS Certified CloudOps Engineer – Associate</b><span>Deploying, operating and monitoring workloads on AWS</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kick">Roadmap</div>
+    <h2>What's coming</h2>
+    <div class="road">
+      <div class="card r"><span class="st live">OUT NOW</span><div><b>Production RAG chatbot</b><span class="d">Hybrid search, reranking, citations, streaming API, tests and Docker</span></div></div>
+      <div class="card r"><span class="st next">NEXT</span><div><b>Testing your RAG before you ship</b><span class="d">Measure answer quality with real questions, before and after every change</span></div></div>
+      <div class="card r"><span class="st plan">PLANNED</span><div><b>AI agents that use tools</b><span class="d">Agents that plan, call APIs and take actions safely</span></div></div>
+      <div class="card r"><span class="st plan">PLANNED</span><div><b>Java + Spring AI</b><span class="d">The same production patterns for Java and Spring Boot developers</span></div></div>
+      <div class="card r"><span class="st plan">PLANNED</span><div><b>Deploying AI apps on AWS</b><span class="d">From a Docker image to a secure, scalable service in the cloud</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="card about">
+      <img src="assets/profile.png" alt="Gyan">
+      <div>
+        <div class="kick">About</div>
+        <h2 style="margin-bottom:0">Hi, I'm Gyan.</h2>
+        <p>I'm a software engineer with 7+ years of building enterprise applications: backend APIs in Java and Spring Boot, Angular and .NET front ends, databases, AWS cloud and DevOps. I'm AWS Certified as a Solutions Architect and a CloudOps Engineer.</p>
+        <p>Gyan Builds AI is where I build complete AI projects step by step, the way software is built at work, and show where they fit in a real company. Every video comes with free source code, so you can run it, change it and make it your own.</p>
+        <p class="note">This is a personal learning channel. Views are my own, and all demo companies and data are fictional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="card final">
+      <div class="kick">Keep building</div>
+      <h2>Learn to build AI apps that are ready for real users</h2>
+      <p class="lead" style="margin:0 auto">A new project regularly, with free code. Subscribe so you don't miss the next build.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>
+        <a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">Follow on GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="">Gyan Builds AI</a>
+    <div class="fl">
+      <a href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <span>© <span id="y">2026</span> Gyan Builds AI · I'm Gyan. Keep building.</span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
