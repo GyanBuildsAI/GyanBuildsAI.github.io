@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gyan Builds AI · Real AI apps, built from idea to production</title>
-<meta name="description" content="Gyan Builds AI: complete AI projects built step by step, from an empty folder to production. RAG, AI agents, MCP, Java and Python backends, AWS and DevOps. Free source code for every video.">
-<meta property="og:title" content="Gyan Builds AI">
+<title>Gyana Ranjan Pradhan · Senior Software Engineer (Java, Spring Boot, AWS) · Gyan Builds AI</title>
+<meta name="description" content="Gyana Ranjan Pradhan (Gyan): Senior Software Engineer with 7+ years in Java, Spring Boot, Microservices, AWS, Angular, Docker and Kubernetes. AWS Certified Solutions Architect and CloudOps Engineer. Exploring Generative AI and Agentic AI through hands-on projects on Gyan Builds AI, with free source code.">
+<meta name="keywords" content="Gyana Ranjan Pradhan, Senior Software Engineer, Java, Spring Boot, Microservices, AWS Certified Solutions Architect, AWS CloudOps, Angular, Docker, Kubernetes, Generative AI, Agentic AI, RAG, Gyan Builds AI">
+<meta name="author" content="Gyana Ranjan Pradhan">
+<meta property="og:title" content="Gyana Ranjan Pradhan · Senior Software Engineer · Gyan Builds AI">
 <meta property="og:description" content="Real AI apps, built from idea to production. Free source code for every video.">
 <meta property="og:image" content="https://gyanbuildsai.github.io/assets/og.jpg">
 <meta property="og:url" content="https://gyanbuildsai.github.io/">
@@ -13,6 +15,15 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#070D1F">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Gyana Ranjan Pradhan","alternateName":"Gyan",
+ "jobTitle":"Senior Software Engineer","url":"https://gyanbuildsai.github.io/",
+ "knowsAbout":["Java","Spring Boot","Microservices","Amazon Web Services","Angular","Docker","Kubernetes","Oracle","Generative AI","Agentic AI","Retrieval-Augmented Generation"],
+ "hasCredential":[{"@type":"EducationalOccupationalCredential","name":"AWS Certified Solutions Architect – Associate","recognizedBy":{"@type":"Organization","name":"Amazon Web Services"}},
+                  {"@type":"EducationalOccupationalCredential","name":"AWS Certified CloudOps Engineer – Associate","recognizedBy":{"@type":"Organization","name":"Amazon Web Services"}}],
+ "alumniOf":{"@type":"CollegeOrUniversity","name":"Biju Patnaik University of Technology"},
+ "sameAs":["https://www.linkedin.com/in/gyana-ranjan-pradhan-861578170/","https://github.com/GyanBuildsAI","https://www.youtube.com/@GyanBuildsAI","https://www.instagram.com/gyanbuildsai/"]}
+</script>
 <style>
 :root{
   --bg:#070D1F; --bg2:#0B1530; --card:#0E1A3A; --line:rgba(59,130,246,.22);
@@ -130,6 +141,27 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .road b{font-size:17px}
 .road span.d{color:var(--muted);font-size:14.5px;display:block}
 
+/* experience timeline */
+.tl{position:relative;margin-top:34px;padding-left:34px}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--blue),var(--cyan))}
+.job{position:relative;padding:28px 30px;margin-bottom:20px}
+.job:before{content:"";position:absolute;left:-30px;top:34px;width:16px;height:16px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(34,211,238,.18)}
+.job .hd{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:baseline}
+.job h3{font-size:22px}
+.job .when{color:var(--cyan);font-weight:700;font-size:14.5px;white-space:nowrap}
+.job .org{color:var(--soft);font-weight:600;margin:4px 0 2px}
+.job .meta{color:var(--muted);font-size:14px}
+.job ul{margin:14px 0 12px;padding-left:20px;color:var(--soft)}
+.job li{margin:6px 0}
+.job h4{margin:16px 0 4px;font-size:16px;color:var(--white)}
+.job h4 span{color:var(--muted);font-weight:500;font-size:14px}
+.core{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.core span{padding:9px 16px;border-radius:12px;font-weight:700;font-size:15px;background:linear-gradient(135deg,rgba(59,130,246,.22),rgba(34,211,238,.14));border:1px solid rgba(34,211,238,.35)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.mini .tile b{display:block;font-size:17px;margin-bottom:4px}
+.mini .tile span{color:var(--muted);font-size:14.5px}
+@media (max-width:720px){.mini{grid-template-columns:1fr}.job{padding:22px}}
+
 /* about */
 .about{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center;padding:40px}
 .about img{width:240px;height:240px;border-radius:50%}
@@ -174,10 +206,11 @@ footer a:hover{color:var(--cyan)}
     <a class="brand" href="#top"><img src="assets/logo.svg" alt="">Gyan Builds AI</a>
     <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <div class="links">
-      <a href="#projects">Projects</a>
-      <a href="#use-cases">Use cases</a>
-      <a href="#skills">Tech stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">AI builds</a>
+      <a href="#skills">Skills</a>
       <a href="#about">About</a>
+      <a href="https://www.linkedin.com/in/gyana-ranjan-pradhan-861578170/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ YouTube</a>
     </div>
   </div>
@@ -193,7 +226,7 @@ footer a:hover{color:var(--cyan)}
         <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ Watch on YouTube</a>
         <a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">⭐ Free code on GitHub</a>
       </div>
-      <div class="who"><img src="assets/profile.png" alt="Gyan"><div><b>Gyan</b> · Software engineer, AWS Certified<br>RAG · AI agents · Java &amp; Python · AWS</div></div>
+      <div class="who"><img src="assets/profile.png" alt="Gyana Ranjan Pradhan"><div><b>Gyana Ranjan Pradhan (Gyan)</b> · Senior Software Engineer · 2× AWS Certified<br>Java · Spring Boot · Microservices · AWS · Angular · Docker · Kubernetes · <a href="#experience" style="color:var(--cyan)">See my experience →</a></div></div>
     </div>
 
     <div class="card chat" aria-label="Example from the RAG policy assistant project">
@@ -215,16 +248,74 @@ footer a:hover{color:var(--cyan)}
   <div class="stats">
     <div class="card stat"><b class="grad">7+ yrs</b><span>building enterprise software</span></div>
     <div class="card stat"><b class="grad">2× AWS</b><span>Certified, Associate level</span></div>
-    <div class="card stat"><b class="grad">100%</b><span>free source code, MIT licensed</span></div>
-    <div class="card stat"><b class="grad">0 → Prod</b><span>empty folder to running container</span></div>
+    <div class="card stat"><b class="grad">3 domains</b><span>automotive, cybersecurity, insurance</span></div>
+    <div class="card stat"><b class="grad">0 → Prod</b><span>platforms built from scratch, live in production</span></div>
   </div>
 </div>
 
+<section id="experience">
+  <div class="wrap">
+    <div class="kick">Experience</div>
+    <h2>Enterprise software, from requirements to production</h2>
+    <p class="lead">Senior Software Engineer with 7+ years across the full software lifecycle: architecture, backend APIs, front ends, databases, integrations, testing, deployment and production support.</p>
+    <div class="core"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>AWS</span><span>Angular</span><span>Docker</span><span>Kubernetes</span><span>Oracle · SQL</span></div>
+
+    <div class="tl">
+      <div class="card job">
+        <div class="hd"><h3>Senior Software Development Engineer</h3><span class="when">Jun 2023 – Present</span></div>
+        <div class="org">Abdul Latif Jameel Enterprises (Saudi Arabia) · via Silberson Limited (Employer of Record)</div>
+        <div class="meta">Full-time · Remote · Automotive</div>
+        <ul>
+          <li>Directly engaged by ALJ after delivering the <b>Workshop Management System (WMS)</b>; own it end to end: enhancements, integrations, performance and production support.</li>
+          <li>Design and develop Java / Spring Boot REST APIs for workshop workflows: vehicle estimation, job cards, job planning, technician tasks, parts, quality checks and invoicing.</li>
+          <li>Integrate WMS with <b>Oracle Fusion Cloud SCM</b> and third-party ERP APIs: purchase, transfer and sales orders, invoicing, repair status, automated part creation and inventory sync.</li>
+          <li>Designed and integrated <b>Oracle IDCS Single Sign-On</b> for the WMS platform without impacting existing security.</li>
+          <li>Production support: root cause analysis, bug fixes, complex SQL / PL-SQL optimisation in Oracle under high transaction loads.</li>
+          <li>Migrated the <b>AutoHub Queue Management System from PHP to C#/.NET</b> (Blazor, Fluent UI, EF Core), preserving every workflow.</li>
+          <li>Maintain the WMS <b>Android app</b> (Java, Retrofit) on the same REST APIs; take part in design reviews and stakeholder discussions.</li>
+        </ul>
+        <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Oracle · PL/SQL</span><span class="chip">Oracle Fusion SCM</span><span class="chip">Oracle IDCS SSO</span><span class="chip">C# · Blazor</span><span class="chip">Android</span>
+      </div>
+
+      <div class="card job">
+        <div class="hd"><h3>Software Engineer → Lead Developer</h3><span class="when">Apr 2019 – May 2023</span></div>
+        <div class="org">Thrymr Software</div>
+        <div class="meta">Full-time · Hyderabad, India</div>
+        <h4>ALJ Enterprises · Workshop Management System <span>· Lead Developer</span></h4>
+        <ul>
+          <li>Promoted to Lead Developer; designed and built WMS <b>from scratch</b> and led the backend architecture (Java, Spring Boot, Angular, Oracle, WebLogic).</li>
+          <li>Integrated WMS with Oracle ERP for invoicing, part consumption, customer data sync and real-time financial operations.</li>
+          <li><b>Live across multiple service centres in Saudi Arabia</b>: estimation, job allocation, task tracking, technician productivity, quality checks and invoicing.</li>
+        </ul>
+        <h4>Quick Heal · Common Renewal Workflow <span>· Senior Developer · Cybersecurity</span></h4>
+        <ul>
+          <li>Designed the entity model, database schema and Spring Boot REST APIs, with FreeMarker pages for in-app licence renewal of Windows security products.</li>
+          <li>Integrated <b>Razorpay and Paytm</b> payments; Angular admin portal for product variants and pricing; designed and managed the AWS infrastructure (EC2, S3, RDS, ELB, SES).</li>
+          <li><b>Live, handling renewals for thousands of users.</b></li>
+        </ul>
+        <h4>MSIG Singapore · Insurance CRM &amp; Policy Purchase <span>· Insurance</span></h4>
+        <ul>
+          <li>Spring Boot APIs for quotations, product selection, proposals and policy issuance (Travel Easy, Maid Plus, Home Easy, Enhanced Home Plus), plus JUnit tests.</li>
+          <li>Gemalto encryption for data protection; AWS EC2, RDS, SES and S3; Angular image uploads straight to S3 through AWS Lambda.</li>
+        </ul>
+        <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Angular</span><span class="chip">AWS</span><span class="chip">Oracle</span><span class="chip">Payment gateways</span><span class="chip">JUnit</span>
+      </div>
+    </div>
+
+    <div class="mini">
+      <div class="card tile"><b>🎓 B.Tech, Computer Science &amp; Engineering</b><span>Biju Patnaik University of Technology, Odisha · 2014 – 2018</span></div>
+      <div class="card tile"><b>📜 Other certificates</b><span>Personal Data Protection Law (PDPL), Aug 2024 · Information Security Awareness, Oct 2023 (Abdul Latif Jameel)</span></div>
+      <div class="card tile"><b>🗣️ Languages</b><span>English · Hindi · Odia</span></div>
+    </div>
+    <div class="cta"><a class="btn btn-g" href="https://www.linkedin.com/in/gyana-ranjan-pradhan-861578170/" target="_blank" rel="noopener">in&nbsp; Connect on LinkedIn</a></div>
+  </div>
+</section>
+
 <section id="projects">
   <div class="wrap">
-    <div class="kick">Projects</div>
+    <div class="kick">AI builds · personal hands-on projects</div>
     <h2>Builds you can run yourself</h2>
-    <p class="lead">Each project is a full app, not a notebook demo: an API, a UI, tests, Docker, and a checklist of what to fix before real users touch it.</p>
+    <p class="lead">Outside work I explore Generative AI and Agentic AI by building complete apps, not notebook demos: an API, a UI, tests, Docker, and a checklist of what to fix before real users touch it. Each one is recorded step by step on YouTube with free code.</p>
 
     <div class="card feat" style="margin-top:34px">
       <div class="im"><img src="assets/rag-thumb.jpg" alt="Project 01 thumbnail: no more hallucinations"></div>
@@ -281,9 +372,9 @@ footer a:hover{color:var(--cyan)}
 
 <section id="skills" style="background:linear-gradient(180deg,transparent,rgba(11,21,48,.7),transparent)">
   <div class="wrap">
-    <div class="kick">Tech stack</div>
-    <h2>What the projects are built with</h2>
-    <p class="lead">AI on top of solid engineering: backend, frontend, data, cloud and DevOps.</p>
+    <div class="kick">Skills</div>
+    <h2>Core expertise and tech stack</h2>
+    <p class="lead">Core: Java, Spring Boot, Microservices, AWS, Angular, Docker and Kubernetes. Generative AI and Agentic AI on top of that solid engineering, explored through hands-on projects.</p>
     <div class="grid2">
       <div class="card tile skill"><h3>🤖 AI &amp; LLM apps</h3>
         <span class="chip">Generative AI</span><span class="chip">Agentic AI</span><span class="chip">RAG</span><span class="chip">LLM integration</span><span class="chip">LangChain</span><span class="chip">Vector databases</span><span class="chip">Hybrid search</span><span class="chip">Reranking</span><span class="chip">Prompt engineering</span></div>
@@ -323,13 +414,14 @@ footer a:hover{color:var(--cyan)}
 <section id="about">
   <div class="wrap">
     <div class="card about">
-      <img src="assets/profile.png" alt="Gyan">
+      <img src="assets/profile.png" alt="Gyana Ranjan Pradhan">
       <div>
         <div class="kick">About</div>
-        <h2 style="margin-bottom:0">Hi, I'm Gyan.</h2>
-        <p>I'm a software engineer with 7+ years of building enterprise applications: backend APIs in Java and Spring Boot, Angular and .NET front ends, databases, AWS cloud and DevOps. I'm AWS Certified as a Solutions Architect and a CloudOps Engineer.</p>
-        <p>Gyan Builds AI is where I build complete AI projects step by step, the way software is built at work, and show where they fit in a real company. Every video comes with free source code, so you can run it, change it and make it your own.</p>
-        <p class="note">This is a personal learning channel. Views are my own, and all demo companies and data are fictional.</p>
+        <h2 style="margin-bottom:0">Hi, I'm Gyana Ranjan Pradhan (Gyan).</h2>
+        <p>I'm a Senior Software Engineer with 7+ years of delivering and supporting enterprise applications across automotive, cybersecurity and insurance: Java and Spring Boot APIs, microservices, Angular and .NET front ends, Oracle and SQL databases, AWS cloud, Docker and Kubernetes. I'm AWS Certified as a Solutions Architect and a CloudOps Engineer. I currently work remotely for Abdul Latif Jameel Enterprises (Saudi Arabia), from India.</p>
+        <p>I'm technology-agnostic: I pick up new stacks quickly and deliver end to end. In my own time I'm exploring Generative AI and Agentic AI hands-on, and Gyan Builds AI is where I build those projects step by step, the way software is built at work. Every video comes with free source code.</p>
+        <div class="cta" style="margin-top:18px"><a class="btn btn-p" href="https://www.linkedin.com/in/gyana-ranjan-pradhan-861578170/" target="_blank" rel="noopener">in&nbsp; LinkedIn profile</a><a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">GitHub</a></div>
+        <p class="note">Gyan Builds AI is a personal learning channel. Views are my own, and all demo companies and data are fictional.</p>
       </div>
     </div>
   </div>
@@ -355,8 +447,10 @@ footer a:hover{color:var(--cyan)}
     <div class="fl">
       <a href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">YouTube</a>
       <a href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/gyana-ranjan-pradhan-861578170/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/gyanbuildsai/" target="_blank" rel="noopener">Instagram</a>
     </div>
-    <span>© <span id="y">2026</span> Gyan Builds AI · I'm Gyan. Keep building.</span>
+    <span>© <span id="y">2026</span> Gyana Ranjan Pradhan · Gyan Builds AI</span>
   </div>
 </footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();
