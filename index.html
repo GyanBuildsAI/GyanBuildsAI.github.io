@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gyana Ranjan Pradhan · Senior Software Engineer (Java, Spring Boot, AWS) · Gyan Builds AI</title>
-<meta name="description" content="Gyana Ranjan Pradhan (Gyan): Senior Software Engineer with 7+ years in Java, Spring Boot, Microservices, AWS, Angular, Docker and Kubernetes. AWS Certified Solutions Architect and CloudOps Engineer. Exploring Generative AI and Agentic AI through hands-on projects on Gyan Builds AI, with free source code.">
-<meta name="keywords" content="Gyana Ranjan Pradhan, Senior Software Engineer, Java, Spring Boot, Microservices, AWS Certified Solutions Architect, AWS CloudOps, Angular, Docker, Kubernetes, Generative AI, Agentic AI, RAG, Gyan Builds AI">
+<meta name="description" content="Gyana Ranjan Pradhan (Gyan): Senior Software Engineer with 7+ years in Java, Spring Boot, Microservices, AWS, Angular, Docker and Kubernetes. AWS Certified Solutions Architect and CloudOps Engineer. Teaching a free Python for AI course on Gyan Builds AI: from zero to Gen AI and Agentic AI, with free code and notes for every lesson.">
+<meta name="keywords" content="Gyana Ranjan Pradhan, Senior Software Engineer, Java, Spring Boot, Microservices, AWS Certified Solutions Architect, AWS CloudOps, Angular, Docker, Kubernetes, Generative AI, Agentic AI, RAG, Python for AI, Python course for beginners, Gyan Builds AI">
 <meta name="author" content="Gyana Ranjan Pradhan">
 <meta property="og:title" content="Gyana Ranjan Pradhan · Senior Software Engineer · Gyan Builds AI">
-<meta property="og:description" content="Real AI apps, built from idea to production. Free source code for every video.">
+<meta property="og:description" content="Free Python for AI course for beginners: from zero to Gen AI and Agentic AI, step by step, with free code and notes for every lesson.">
 <meta property="og:image" content="https://gyanbuildsai.github.io/assets/og.jpg">
 <meta property="og:url" content="https://gyanbuildsai.github.io/">
 <link rel="canonical" href="https://gyanbuildsai.github.io/">
@@ -89,6 +89,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .no{border-color:rgba(248,113,113,.45)}
 .no .src{color:var(--red)}
 .chat .foot{padding:12px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between}
+
+.code{margin:0;padding:22px;font-family:var(--mono);font-size:14.5px;line-height:1.7;color:var(--soft);white-space:pre;overflow-x:auto}
+.code .kw{color:#C084FC}.code .nu{color:var(--amber)}.code .cm{color:var(--green)}
 
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:10px}
@@ -206,6 +209,7 @@ footer a:hover{color:var(--cyan)}
     <a class="brand" href="#top"><img src="assets/logo.svg" alt="">Gyan Builds AI</a>
     <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <div class="links">
+      <a href="#course">Course</a>
       <a href="#experience">Experience</a>
       <a href="#projects">AI builds</a>
       <a href="#skills">Skills</a>
@@ -219,27 +223,27 @@ footer a:hover{color:var(--cyan)}
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="kick">AI engineering · step by step</div>
-      <h1>Real AI apps, built from <span class="grad">idea to production</span>.</h1>
-      <p class="lead">Complete AI projects, coded line by line, tested and shipped in Docker. Every video shows how the app would be used in a real company, and every line of code is free on GitHub.</p>
+      <div class="kick">Free course · for complete beginners</div>
+      <h1>Python for AI: from <span class="grad">zero to AI agents</span>.</h1>
+      <p class="lead">Learn Python step by step, then use it for Gen AI and Agentic AI. Every lesson: the idea on a whiteboard, the code live in VS Code with every line commented, then practice. No experience needed, and the code and notes for every lesson are free on GitHub.</p>
       <div class="cta">
-        <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ Watch on YouTube</a>
-        <a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">⭐ Free code on GitHub</a>
+        <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI" target="_blank" rel="noopener">▶ Start the course</a>
+        <a class="btn btn-g" href="https://github.com/GyanBuildsAI/python-for-ai-course" target="_blank" rel="noopener">⭐ Code &amp; notes on GitHub</a>
       </div>
       <div class="who"><img src="assets/profile.png" alt="Gyana Ranjan Pradhan"><div><b>Gyana Ranjan Pradhan (Gyan)</b> · Senior Software Engineer · 2× AWS Certified<br>Java · Spring Boot · Microservices · AWS · Angular · Docker · Kubernetes · <a href="#experience" style="color:var(--cyan)">See my experience →</a></div></div>
     </div>
 
-    <div class="card chat" aria-label="Example from the RAG policy assistant project">
-      <div class="top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>Policy Assistant · from Project 01</span></div>
-      <div class="body">
-        <div class="q">How many sick days do I get?</div>
-        <div class="a">Employees receive <b>12 days</b> of paid sick leave per year <span class="cite">[1]</span>.
-          <span class="src">[1] leave_policy.md · 3. Sick leave</span></div>
-        <div class="q">What is the CEO's salary?</div>
-        <div class="a no">I couldn't find this in the company policies. Please contact HR.
-          <span class="src">✗ Not in the documents: refuses to guess</span></div>
-      </div>
-      <div class="foot"><span>Hybrid search · reranking · citations</span><span>Demo · fictional company</span></div>
+    <div class="card chat" aria-label="A tiny agent loop from Lesson 0">
+      <div class="top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span>The agent loop · Lesson 0</span></div>
+      <pre class="code"><span class="cm"># every AI agent runs the same 4-step loop</span>
+<span class="kw">for</span> step <span class="kw">in</span> range(<span class="nu">3</span>):
+    data = perceive()      <span class="cm"># 1. gather data</span>
+    plan = reason(data)    <span class="cm"># 2. decide what to do</span>
+    result = act(plan)     <span class="cm"># 3. do it</span>
+    learn(result)          <span class="cm"># 4. remember, improve</span>
+
+<span class="cm"># and it's just Python 🐍</span></pre>
+      <div class="foot"><span>Whiteboard → code → practice</span><span>Python for AI · Lesson 0</span></div>
     </div>
   </div>
 </header>
@@ -252,6 +256,33 @@ footer a:hover{color:var(--cyan)}
     <div class="card stat"><b class="grad">0 → Prod</b><span>platforms built from scratch, live in production</span></div>
   </div>
 </div>
+
+<section id="course">
+  <div class="wrap">
+    <div class="kick">What we're building now</div>
+    <h2>Python for AI Full Course for Beginners</h2>
+    <p class="lead">Zero to Gen AI &amp; Agentic AI, slowly and step by step. Start with Lesson 0 and watch in order; new lessons are added regularly.</p>
+    <div class="road">
+      <div class="card r"><span class="st live">LESSON 0</span><div><b>Python for AI Full Course: Roadmap to Gen AI &amp; Agentic AI</b><span class="d">What AI, Gen AI and AI agents are, a tiny agent in code, and the full roadmap</span></div></div>
+      <div class="card r"><span class="st live">LESSON 1</span><div><b>Python + VS Code Setup for Beginners</b><span class="d">Install Python and VS Code, ways to run code, your first program and first errors</span></div></div>
+      <div class="card r"><span class="st live">LESSON 2</span><div><b>Python Variables &amp; Data Types Explained</b><span class="d">int, float, bool, str, variables, naming rules, del and 4 ways to assign</span></div></div>
+      <div class="card r"><span class="st live">LESSON 3</span><div><b>Python print(), Comments &amp; f-strings</b><span class="d">Comments, keywords, print() with sep and end, and f-strings</span></div></div>
+      <div class="card r"><span class="st live">LESSON 4</span><div><b>Python Type Casting: int, float, str</b><span class="d">type(), casting between types, and what can't be cast</span></div></div>
+      <div class="card r"><span class="st live">LESSON 5</span><div><b>Python input() Explained + Mini AI App</b><span class="d">Reading user input, casting chains, and a small app</span></div></div>
+      <div class="card r"><span class="st next">NEXT</span><div><b>Strings, lists, tuples, sets and dictionaries</b><span class="d">Then operators, conditions, loops, functions, files and classes</span></div></div>
+    </div>
+    <div class="steps" style="grid-template-columns:repeat(4,1fr)">
+      <div class="card step"><h3>Board</h3><p>What it is, why we need it and how it works, drawn like a classroom.</p></div>
+      <div class="card step"><h3>Code</h3><p>Live in VS Code, every line commented, run after every part.</p></div>
+      <div class="card step"><h3>Errors</h3><p>Common errors made on purpose, read and fixed, so you're not scared of them.</p></div>
+      <div class="card step"><h3>Practice</h3><p>Every lesson ends with a recap and a small task.</p></div>
+    </div>
+    <div class="cta">
+      <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+      <a class="btn btn-g" href="https://github.com/GyanBuildsAI/python-for-ai-course" target="_blank" rel="noopener">Code, notes &amp; practice</a>
+    </div>
+  </div>
+</section>
 
 <section id="experience">
   <div class="wrap">
@@ -313,9 +344,9 @@ footer a:hover{color:var(--cyan)}
 
 <section id="projects">
   <div class="wrap">
-    <div class="kick">AI builds · personal hands-on projects</div>
-    <h2>Builds you can run yourself</h2>
-    <p class="lead">Outside work I explore Generative AI and Agentic AI by building complete apps, not notebook demos: an API, a UI, tests, Docker, and a checklist of what to fix before real users touch it. Each one is recorded step by step on YouTube with free code.</p>
+    <div class="kick">Earlier build · personal hands-on project</div>
+    <h2>A complete AI app, built end to end</h2>
+    <p class="lead">Outside work I explore Generative AI and Agentic AI by building complete apps, not notebook demos: an API, a UI, tests, Docker, and a checklist of what to fix before real users touch it. It is recorded step by step on YouTube.</p>
 
     <div class="card feat" style="margin-top:34px">
       <div class="im"><img src="assets/rag-thumb.jpg" alt="Project 01 thumbnail: no more hallucinations"></div>
@@ -327,45 +358,13 @@ footer a:hover{color:var(--cyan)}
           <li>Hybrid search: vectors + BM25 keywords, merged with RRF</li>
           <li>Cross-encoder reranking and grounded prompts with citations</li>
           <li>Streaming FastAPI backend and a one-line website widget</li>
-          <li>Unit tests without an API key, and Docker</li>
+          <li>Unit tests and Docker</li>
         </ul>
         <div><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">Chroma</span><span class="chip">FastAPI</span><span class="chip">Groq</span><span class="chip">Docker</span></div>
         <div class="cta" style="margin-top:18px">
           <a class="btn btn-p" href="https://youtu.be/Um0lP5chOPM" target="_blank" rel="noopener">▶ Watch the build</a>
-          <a class="btn btn-g" href="https://github.com/GyanBuildsAI/rag-policy-assistant" target="_blank" rel="noopener">View code</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="use-cases" style="background:linear-gradient(180deg,transparent,rgba(11,21,48,.7),transparent)">
-  <div class="wrap">
-    <div class="kick">Where it's used</div>
-    <h2>How companies use apps like these</h2>
-    <p class="lead">The same patterns power real business tools. Swap the documents or the data, and the app solves a different problem.</p>
-    <div class="grid3">
-      <div class="card tile"><div class="ic">🧑‍💼</div><h3>HR policy assistant</h3><p>Leave, travel and conduct questions answered in seconds, with the exact policy section.</p></div>
-      <div class="card tile"><div class="ic">🛠️</div><h3>IT helpdesk</h3><p>Security rules, device policies and how-to guides, straight from the runbooks.</p></div>
-      <div class="card tile"><div class="ic">💬</div><h3>Customer support</h3><p>Answers from product manuals and FAQs, with a source the agent can check.</p></div>
-      <div class="card tile"><div class="ic">🏦</div><h3>Banking &amp; insurance</h3><p>Product terms and eligibility rules, where a wrong answer is not an option.</p></div>
-      <div class="card tile"><div class="ic">🏥</div><h3>Hospital admin</h3><p>Admission, billing and process questions for staff, from internal procedures.</p></div>
-      <div class="card tile"><div class="ic">⚖️</div><h3>Legal &amp; contracts</h3><p>Search clauses across long contracts and see exactly where each answer comes from.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="kick">The method</div>
-    <h2>How every build works</h2>
-    <p class="lead">The same way software is built at work: plan it, build it in small steps, prove it works, and ship it.</p>
-    <div class="steps">
-      <div class="card step"><h3>Problem</h3><p>A real business problem, and a demo of the finished app.</p></div>
-      <div class="card step"><h3>Architecture</h3><p>Flow diagrams first, and why each component was chosen.</p></div>
-      <div class="card step"><h3>Code</h3><p>From an empty folder, line by line, with every new term explained.</p></div>
-      <div class="card step"><h3>Test</h3><p>Unit tests and real questions, including the ones it should refuse.</p></div>
-      <div class="card step"><h3>Ship</h3><p>Docker, deployment, and a production checklist.</p></div>
     </div>
   </div>
 </section>
@@ -400,13 +399,12 @@ footer a:hover{color:var(--cyan)}
 <section>
   <div class="wrap">
     <div class="kick">Roadmap</div>
-    <h2>What's coming</h2>
+    <h2>Where the course goes</h2>
     <div class="road">
-      <div class="card r"><span class="st live">OUT NOW</span><div><b>Production RAG app that never hallucinates</b><span class="d">Hybrid search, reranking, citations, streaming API, tests and Docker</span></div></div>
-      <div class="card r"><span class="st next">NEXT</span><div><b>Testing your RAG before you ship</b><span class="d">Measure answer quality with real questions, before and after every change</span></div></div>
-      <div class="card r"><span class="st plan">PLANNED</span><div><b>AI agents that use tools</b><span class="d">Agents that plan, call APIs and take actions safely</span></div></div>
-      <div class="card r"><span class="st plan">PLANNED</span><div><b>Java + Spring AI</b><span class="d">The same production patterns for Java and Spring Boot developers</span></div></div>
-      <div class="card r"><span class="st plan">PLANNED</span><div><b>Deploying AI apps on AWS</b><span class="d">From a Docker image to a secure, scalable service in the cloud</span></div></div>
+      <div class="card r"><span class="st live">NOW</span><div><b>Python</b><span class="d">From setup to functions, files and classes, with small projects like an ATM app</span></div></div>
+      <div class="card r"><span class="st plan">THEN</span><div><b>Gen AI</b><span class="d">LLMs, prompts, model APIs and RAG: chatbots and a PDF question-answering app</span></div></div>
+      <div class="card r"><span class="st plan">THEN</span><div><b>Agentic AI</b><span class="d">Tools, Pydantic AI, CrewAI, LangGraph and MCP: real agents</span></div></div>
+      <div class="card r"><span class="st plan">THEN</span><div><b>Deployment</b><span class="d">Streamlit, FastAPI, Docker and the cloud, so your apps go live</span></div></div>
     </div>
   </div>
 </section>
@@ -419,7 +417,7 @@ footer a:hover{color:var(--cyan)}
         <div class="kick">About</div>
         <h2 style="margin-bottom:0">Hi, I'm Gyana Ranjan Pradhan (Gyan).</h2>
         <p>I'm a Senior Software Engineer with 7+ years of delivering and supporting enterprise applications across automotive, cybersecurity and insurance: Java and Spring Boot APIs, microservices, Angular and .NET front ends, Oracle and SQL databases, AWS cloud, Docker and Kubernetes. I'm AWS Certified as a Solutions Architect and a CloudOps Engineer. I currently work remotely for Abdul Latif Jameel Enterprises (Saudi Arabia), from India.</p>
-        <p>I'm technology-agnostic: I pick up new stacks quickly and deliver end to end. In my own time I'm exploring Generative AI and Agentic AI hands-on, and Gyan Builds AI is where I build those projects step by step, the way software is built at work. Every video comes with free source code.</p>
+        <p>I'm technology-agnostic: I pick up new stacks quickly and deliver end to end. In my own time I'm exploring Generative AI and Agentic AI hands-on, and On Gyan Builds AI I now teach a free Python for AI course: from zero, step by step, to Gen AI and AI agents, with the code and notes for every lesson free on GitHub.</p>
         <div class="cta" style="margin-top:18px"><a class="btn btn-p" href="https://www.linkedin.com/in/gyana-ranjan-pradhan-861578170/" target="_blank" rel="noopener">in&nbsp; LinkedIn profile</a><a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">GitHub</a></div>
         <p class="note">Gyan Builds AI is a personal learning channel. Views are my own, and all demo companies and data are fictional.</p>
       </div>
@@ -431,11 +429,11 @@ footer a:hover{color:var(--cyan)}
   <div class="wrap">
     <div class="card final">
       <div class="kick">Keep building</div>
-      <h2>Learn to build AI apps that are ready for real users</h2>
-      <p class="lead" style="margin:0 auto">A new project regularly, with free code. Subscribe so you don't miss the next build.</p>
+      <h2>Learn Python for AI, from zero</h2>
+      <p class="lead" style="margin:0 auto">New lessons are added regularly, with free code and notes. Subscribe so you don't miss the next lesson.</p>
       <div class="cta">
         <a class="btn btn-p" href="https://www.youtube.com/@GyanBuildsAI?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>
-        <a class="btn btn-g" href="https://github.com/GyanBuildsAI" target="_blank" rel="noopener">Follow on GitHub</a>
+        <a class="btn btn-g" href="https://github.com/GyanBuildsAI/python-for-ai-course" target="_blank" rel="noopener">Course code on GitHub</a>
       </div>
     </div>
   </div>
